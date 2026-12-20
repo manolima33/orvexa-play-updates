@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.2.0",
-  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.0/orvexa-play-v1.2.0.apk",
+  "versionCode": 6,
+  "versionName": "1.2.1",
+  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.1/orvexa-play-v1.2.1.apk",
   "obrigatoria": false,
-  "sha256": "424c8b7d41d9b4b43e7c2f1fdcbf3df68ca4c37bb5c4d92e70c25b74ea60d781",
-  "novidades": "• Catálogos de filmes e séries melhorados, com filtros de prévia e agrupamentos\n• Melhorias de estabilidade e desempenho\n"
+  "sha256": "1b0a7953d2cb76fbd7a724aef1be008d789113f76bd5644b6fcb48a2f8c54023",
+  "novidades": "• Classificação de conteúdo e filtros dos catálogos de filmes e séries melhorados\n• Melhorias de estabilidade e desempenho\n"
 }
