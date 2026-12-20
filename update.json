@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.1",
-  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.1.1/orvexa-play-v1.1.1.apk",
+  "versionCode": 4,
+  "versionName": "1.1.2",
+  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.1.2/orvexa-play-v1.1.2.apk",
   "obrigatoria": false,
-  "sha256": "581b520f37b771486909a305ae24c4b2f5fe2d78a676824a812e2ad3f46cead5",
-  "novidades": "• Versão de teste do sistema de atualização automática\n• Se você está vendo esta janela, a atualização pelo GitHub funcionou\n"
+  "sha256": "50ccd26c6c31ba6776b41b15457eb1174f047ba817a85860019311e627a2ca4b",
+  "novidades": "• Banner principal da tela inicial agora rola automaticamente\n• Melhorias de estabilidade\n"
 }
