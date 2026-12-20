@@ -1,0 +1,8 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.1.0/orvexa-play-v1.1.0.apk",
+  "obrigatoria": false,
+  "sha256": "33eca6276bafeeed8be3cdb22180f868aa1aedf02203208f531e4e34c711f178",
+  "novidades": "• Sistema de atualização automática pelo GitHub\n• Verificação de nova versão ao abrir o app e nas Configurações\n• Melhorias de estabilidade\n"
+}
