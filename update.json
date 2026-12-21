@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "1.2.8",
-  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.8/orvexa-play-v1.2.8.apk",
+  "versionCode": 14,
+  "versionName": "1.2.9",
+  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.9/orvexa-play-v1.2.9.apk",
   "obrigatoria": false,
-  "sha256": "a2d082557c255e47300177c18f413fa59b9741e1c18ac9ff22de4256dcefe3d3",
-  "novidades": "• Perfis de TV DLNA e compartilhamento de filmes e séries melhorados\n• Melhorias de estabilidade\n"
+  "sha256": "bbfe8e69aa77bdc6bab256cf4471a2be687ce3bb8a9eda52ba67087ed4dc9698",
+  "novidades": "• Transmissão DLNA mais confiável, com avisos de compatibilidade de áudio\n• Diagnóstico de transmissão melhorado\n"
 }
