@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.2.5",
-  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.5/orvexa-play-v1.2.5.apk",
+  "versionCode": 11,
+  "versionName": "1.2.6",
+  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.6/orvexa-play-v1.2.6.apk",
   "obrigatoria": false,
-  "sha256": "519c079fa0934352afd098ae1b6cfc5245b532cf7cfeaf97d6fb064b0e87d3bf",
-  "novidades": "• Detecção de conexão melhorada, inclusive no modo avião\n• Barra superior renovada e melhorias de estabilidade\n"
+  "sha256": "fa1ba1e5cf873dbc2dd3ddb9c9dfbcc7d718a1bdb01cc4cec0e25627d6cf33f8",
+  "novidades": "• Transmissão DLNA mais estável, com mensagens de erro mais claras\n• Melhorias de estabilidade\n"
 }
