@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "1.2.6",
-  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.6/orvexa-play-v1.2.6.apk",
+  "versionCode": 12,
+  "versionName": "1.2.7",
+  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.7/orvexa-play-v1.2.7.apk",
   "obrigatoria": false,
-  "sha256": "fa1ba1e5cf873dbc2dd3ddb9c9dfbcc7d718a1bdb01cc4cec0e25627d6cf33f8",
-  "novidades": "• Transmissão DLNA mais estável, com mensagens de erro mais claras\n• Melhorias de estabilidade\n"
+  "sha256": "444f41fdb1e67412bd108376fb3d466603048bfc7d5fa82430580f8fa1d9e122",
+  "novidades": "• Transmissão DLNA e Cast otimizados, com recuperação de conexão melhorada\n• Melhorias de desempenho e estabilidade\n"
 }
