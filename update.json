@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.2.2",
-  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.2/orvexa-play-v1.2.2.apk",
+  "versionCode": 8,
+  "versionName": "1.2.3",
+  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.3/orvexa-play-v1.2.3.apk",
   "obrigatoria": false,
-  "sha256": "acd3de95954162242b5dcb07de9cd755caab6fcf84991698bbde4df157c48cc7",
-  "novidades": "• Reprodução mais estável: melhorias no controle do player e na janela flutuante (PiP)\n• Correções e melhorias de desempenho\n"
+  "sha256": "b258f3822f70bde9c8b3492ab521c86ab226a997234dd3ef06ba9e053967b676",
+  "novidades": "• Grupos de canais ao vivo organizados e mais rápidos para navegar\n• Melhorias de desempenho e estabilidade\n"
 }
