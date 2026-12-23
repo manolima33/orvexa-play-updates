@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "1.2.11",
-  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.11/orvexa-play-v1.2.11.apk",
+  "versionCode": 17,
+  "versionName": "1.2.12",
+  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.12/orvexa-play-v1.2.12.apk",
   "obrigatoria": false,
-  "sha256": "aaa4d042ad198174cca94151ecd8c9261bbe505d533d714d14720cc85f7bdcc5",
-  "novidades": "• Descoberta de aparelhos Cast e DLNA melhorada, com mais compatibilidade com TVs Samsung e LG\n• Melhorias de estabilidade\n"
+  "sha256": "75b96a1df5b981671c26fb8db74aa76f995bd27952d69f19136d5f2026f8f23e",
+  "novidades": "• Nova identidade visual: ícones e logos do ORVEXA PLAY atualizados\n• Melhorias de estabilidade\n"
 }
