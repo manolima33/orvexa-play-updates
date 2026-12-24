@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "1.2.13",
-  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.13/orvexa-play-v1.2.13.apk",
+  "versionCode": 19,
+  "versionName": "1.2.14",
+  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.14/orvexa-play-v1.2.14.apk",
   "obrigatoria": false,
-  "sha256": "607df784ec55ee68e707e3114c1eb7e2ae325594f1526a43b1a6f31b1bebc63e",
-  "novidades": "• Ícones e logos atualizados, inclusive para TV\n• Melhorias de estabilidade\n"
+  "sha256": "bfc34e35690539ecda43ff15729422b3bf30b658b3980f70f5d889333008ef5f",
+  "novidades": "• Listas de canais e de filmes/séries agora podem ser configuradas separadamente\n• Melhorias de compatibilidade e estabilidade\n"
 }
