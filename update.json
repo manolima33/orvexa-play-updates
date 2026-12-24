@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "1.2.16",
-  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.16/orvexa-play-v1.2.16.apk",
+  "versionCode": 22,
+  "versionName": "1.2.17",
+  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.17/orvexa-play-v1.2.17.apk",
   "obrigatoria": false,
-  "sha256": "01fb596703972c25728d8d058498b095f7b9ed500b0fdcb01b662701e95a23bc",
-  "novidades": "• Reprodução e transmissão para a TV mais estáveis\n• Melhorias de compatibilidade\n"
+  "sha256": "bd6c35e8e5216018cc8eb298dd5013a035497f22e376ac030c1adf9096b5d22a",
+  "novidades": "• Transmissão para a TV mais estável\n• Melhorias de reprodução\n"
 }
