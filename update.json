@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "1.2.23",
-  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.23/orvexa-play-v1.2.23.apk",
+  "versionCode": 29,
+  "versionName": "1.2.24",
+  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.24/orvexa-play-v1.2.24.apk",
   "obrigatoria": false,
-  "sha256": "3aeb09ec97f6bed87ffcd7625d71eea6f88e9dd9a6632af2f94c9f585df2fe49",
-  "novidades": "• Tela de configurações mais limpa e organizada\n• Melhorias de desempenho\n"
+  "sha256": "44f9020b6a689981953f354fdccbd98e101cdccba0ad9d7c8a603fae2ce6eb80",
+  "novidades": "• Nova Central de Add-ons\n• Complementos oficiais: EPG, Acessibilidade e Temas\n"
 }
