@@ -1,0 +1,32 @@
+{
+  "official": [
+    {
+      "id": "orvexa.epg",
+      "name": "ORVEXA EPG",
+      "version": "1.0.0",
+      "category": "epg",
+      "description": "Ativa ou desativa o Guia de Programação (EPG) integrado nos canais ao vivo sem apagar nenhum dado salvo.",
+      "developer": "ORVEXA PLAY",
+      "group": "official"
+    },
+    {
+      "id": "orvexa.accessibility",
+      "name": "ORVEXA Accessibility",
+      "version": "1.0.0",
+      "category": "accessibility",
+      "description": "Ajuste real do tamanho das letras e modo de alto contraste para leitura confortável em celulares, tablets e TVs.",
+      "developer": "ORVEXA PLAY",
+      "group": "official"
+    },
+    {
+      "id": "orvexa.themes",
+      "name": "ORVEXA Themes",
+      "version": "1.0.0",
+      "category": "themes",
+      "description": "Personalize a aparência do aplicativo com temas escuros reais e restauração imediata para o tema original.",
+      "developer": "ORVEXA PLAY",
+      "group": "official"
+    }
+  ],
+  "community": []
+}
