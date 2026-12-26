@@ -28,5 +28,17 @@
       "group": "official"
     }
   ],
-  "community": []
+  "community": [
+    {
+      "id": "org.stremio.tmdbcollections",
+      "name": "TMDB Collections",
+      "version": "2.2.1",
+      "category": "movies",
+      "description": "Coleções do TMDB em português: filmes agrupados por coleção, populares, novos lançamentos e mais bem avaliados, com pesquisa.",
+      "developer": "Comunidade Stremio",
+      "group": "community",
+      "manifestUrl": "https://61ab9c85a149-tmdb-collections.baby-beamup.club/%7B%22enableAdultContent%22%3Afalse%2C%22enableSearch%22%3Atrue%2C%22enableCollectionFromMovie%22%3Atrue%2C%22language%22%3A%22pt%22%2C%22catalogList%22%3A%5B%22popular%22%2C%22newReleases%22%2C%22topRated%22%2C%22topRatedByCountry%22%2C%22topRatedByCompany%22%5D%2C%22discoverOnly%22%3A%7B%22popular%22%3Afalse%2C%22newReleases%22%3Afalse%2C%22topRated%22%3Afalse%2C%22topRatedByCountry%22%3Atrue%2C%22topRatedByCompany%22%3Atrue%7D%7D/manifest.json",
+      "resources": ["catalog", "meta", "stream"]
+    }
+  ]
 }
