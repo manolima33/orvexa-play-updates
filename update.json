@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "1.2.27",
-  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.27/orvexa-play-v1.2.27.apk",
+  "versionCode": 33,
+  "versionName": "1.2.28",
+  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.28/orvexa-play-v1.2.28.apk",
   "obrigatoria": false,
-  "sha256": "8d94cf530e4520941aaa5868067954b72cf6a8c984bbe2dcd896284dde503ecb",
-  "novidades": "• Catálogo oficial de Add-ons: instale com um toque\n• Oficiais ORVEXA e comunidade separados\n"
+  "sha256": "b8cb4cd8df308755eaa3e288c8354a90cc001e3fea9d7599c98bd63e2c3046bd",
+  "novidades": "• Correção: catálogos de add-ons configurados carregando\n• Melhorias de estabilidade\n"
 }
