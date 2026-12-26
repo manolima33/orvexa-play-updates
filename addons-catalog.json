@@ -38,7 +38,38 @@
       "developer": "Comunidade Stremio",
       "group": "community",
       "manifestUrl": "https://61ab9c85a149-tmdb-collections.baby-beamup.club/%7B%22enableAdultContent%22%3Afalse%2C%22enableSearch%22%3Atrue%2C%22enableCollectionFromMovie%22%3Atrue%2C%22language%22%3A%22pt%22%2C%22catalogList%22%3A%5B%22popular%22%2C%22newReleases%22%2C%22topRated%22%2C%22topRatedByCountry%22%2C%22topRatedByCompany%22%5D%2C%22discoverOnly%22%3A%7B%22popular%22%3Afalse%2C%22newReleases%22%3Afalse%2C%22topRated%22%3Afalse%2C%22topRatedByCountry%22%3Atrue%2C%22topRatedByCompany%22%3Atrue%7D%7D/manifest.json",
-      "resources": ["catalog", "meta", "stream"]
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ]
+    },
+    {
+      "id": "com.linvo.cinemeta",
+      "name": "Cinemeta",
+      "version": "3.0.14",
+      "category": "movies",
+      "description": "Catálogos oficiais de filmes e séries com capas, sinopses e avaliações.",
+      "developer": "Stremio",
+      "group": "community",
+      "manifestUrl": "https://v3-cinemeta.strem.io/manifest.json",
+      "resources": [
+        "catalog",
+        "meta"
+      ]
+    },
+    {
+      "id": "org.stremio.opensubtitlesv3",
+      "name": "OpenSubtitles v3",
+      "version": "1.0.0",
+      "category": "subtitles",
+      "description": "Legendas para filmes e séries, incluindo português quando disponível.",
+      "developer": "Stremio",
+      "group": "community",
+      "manifestUrl": "https://opensubtitles-v3.strem.io/manifest.json",
+      "resources": [
+        "subtitles"
+      ]
     }
   ]
 }
