@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "1.2.33",
-  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.33/orvexa-play-v1.2.33.apk",
+  "versionCode": 39,
+  "versionName": "1.2.34",
+  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.34/orvexa-play-v1.2.34.apk",
   "obrigatoria": false,
-  "sha256": "0e138290cedbf433be475fc2f33f32a2a3bcb92583d00dbae77fe58f6e73dcab",
-  "novidades": "• Correção: aplicativo abrindo normalmente\n• Melhorias de estabilidade\n"
+  "sha256": "722b71c25a14c6a25e135364f1768e6f05c3109acbe6f4d3a6f17f633c5d58a4",
+  "novidades": "• Novo ícone e logo do ORVEXA PLAY\n• Correção de abertura do aplicativo\n"
 }
