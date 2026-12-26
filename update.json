@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "1.2.28",
-  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.28/orvexa-play-v1.2.28.apk",
+  "versionCode": 34,
+  "versionName": "1.2.29",
+  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.29/orvexa-play-v1.2.29.apk",
   "obrigatoria": false,
-  "sha256": "b8cb4cd8df308755eaa3e288c8354a90cc001e3fea9d7599c98bd63e2c3046bd",
-  "novidades": "• Correção: catálogos de add-ons configurados carregando\n• Melhorias de estabilidade\n"
+  "sha256": "d52bee55daa2ddcda4705cde7d7bf676c76624350dd709bb2ac4651260cf05ac",
+  "novidades": "• Central de Add-ons removida\n• Menu mais simples: Início, TV ao Vivo, Filmes, Séries e Buscar\n• Melhorias de estabilidade\n"
 }
