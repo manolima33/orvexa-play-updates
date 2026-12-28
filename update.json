@@ -1,8 +1,8 @@
 {
-  "versionCode": 47,
-  "versionName": "1.2.42",
-  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.42/orvexa-play-v1.2.42.apk",
+  "versionCode": 48,
+  "versionName": "1.2.43",
+  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.43/orvexa-play-v1.2.43.apk",
   "obrigatoria": false,
-  "sha256": "9ef496469ce40f02a4cc9eb33a687a873f3077eaa37e6dd5c9982fd4b3ddb6f6",
-  "novidades": "• EPG no player com logo do canal\n• Nome do filme/programa que está passando\n• Horário, progresso e próximo programa\n"
+  "sha256": "b9cf4f2442b8ce01f89e706e015594cae7efffb0c18c095a919e63fd26b7b7d0",
+  "novidades": "• Bolinha de conexão verde viva no topo\n• Brilho verde discreto quando conectado\n"
 }
