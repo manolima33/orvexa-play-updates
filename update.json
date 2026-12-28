@@ -1,8 +1,8 @@
 {
-  "versionCode": 50,
-  "versionName": "1.2.45",
-  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.45/orvexa-play-v1.2.45.apk",
+  "versionCode": 51,
+  "versionName": "1.2.46",
+  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.46/orvexa-play-v1.2.46.apk",
   "obrigatoria": false,
-  "sha256": "5f0f0e1950f6172817e6667be8ff4ee63e61d0aa80737804405fe04c2b904a65",
-  "novidades": "• Bolinhas de ao vivo e conexão verde viva\n• Brilho verde discreto nos indicadores de status\n"
+  "sha256": "84c8a2ad9da7c30b4957e7957918e858cc427cba88ea3054be467156f77a6d45",
+  "novidades": "• EPG embaixo mais completo no player\n• Logo, número, categoria, qualidade e quanto falta\n• Sinopse, progresso e próximo programa\n"
 }
