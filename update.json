@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
-  "versionName": "1.2.50",
-  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.50/orvexa-play-v1.2.50.apk",
+  "versionCode": 56,
+  "versionName": "1.2.51",
+  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.51/orvexa-play-v1.2.51.apk",
   "obrigatoria": false,
-  "sha256": "e06b1e8fafb1ddb3267b687cc3af8b69216ab5567ec4a5628e0b6ec294b2e6f2",
-  "novidades": "• Logo do topo menor, com margem\n• Mesmo símbolo verde, sem encostar nas bordas\n"
+  "sha256": "6604899e85f7984a261a5cf48a3805c3e2dbfbc90d25495318a2859e6175d81f",
+  "novidades": "• Bolinha do AO VIVO vermelha no player\n• Linha de progresso continua verde\n"
 }
