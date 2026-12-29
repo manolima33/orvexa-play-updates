@@ -1,8 +1,8 @@
 {
-  "versionCode": 54,
-  "versionName": "1.2.49",
-  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.49/orvexa-play-v1.2.49.apk",
+  "versionCode": 55,
+  "versionName": "1.2.50",
+  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.50/orvexa-play-v1.2.50.apk",
   "obrigatoria": false,
-  "sha256": "cba47ada4831137b37d36f2ed9cb1695d62e7ceaba13f90752e6195315b17f11",
-  "novidades": "• EPG mais completo: título, sinopse e logo\n• Buscar com recentes e sugestões\n• Nomes de canais, abas e Cast verde\n"
+  "sha256": "e06b1e8fafb1ddb3267b687cc3af8b69216ab5567ec4a5628e0b6ec294b2e6f2",
+  "novidades": "• Logo do topo menor, com margem\n• Mesmo símbolo verde, sem encostar nas bordas\n"
 }
