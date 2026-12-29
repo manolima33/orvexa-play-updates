@@ -1,8 +1,8 @@
 {
-  "versionCode": 52,
-  "versionName": "1.2.47",
-  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.47/orvexa-play-v1.2.47.apk",
+  "versionCode": 53,
+  "versionName": "1.2.48",
+  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.48/orvexa-play-v1.2.48.apk",
   "obrigatoria": false,
-  "sha256": "8e2aba77aa9b74529a766a4f4988c595652b162f502480c00e5d9e1a413b3505",
-  "novidades": "• EPG embaixo mais igual à referência\n• Nome completo do canal e logo maior\n• Sinopse visível também com o celular deitado\n"
+  "sha256": "80625b07aa09d5777b2aa538fec96cc6cfb7b145353c836106df21701dd4c286",
+  "novidades": "• Ícone do aplicativo menor, com margem\n• Mesmo símbolo verde, sem encostar nas bordas\n"
 }
