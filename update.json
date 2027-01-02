@@ -1,8 +1,8 @@
 {
-  "versionCode": 57,
-  "versionName": "1.2.52",
-  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.52/orvexa-play-v1.2.52.apk",
+  "versionCode": 58,
+  "versionName": "1.2.53",
+  "apkUrl": "https://github.com/manolima33/orvexa-play-updates/releases/download/v1.2.53/orvexa-play-v1.2.53.apk",
   "obrigatoria": false,
-  "sha256": "0b20ffe73a6ff490db2cf2f774464f517383f835bb3e4dd65d9e597d7ccbdab8",
-  "novidades": "• EPG agora atualiza automaticamente a cada 6 horas, com o aplicativo aberto ou fechado\n• Nova opção em Configurações > Guia de Programação (EPG) para ligar ou desligar a atualização automática\n• O botão Atualizar EPG continua funcionando para atualizar na hora\n"
+  "sha256": "258e9c5342628f8e58aca3fd9a36e579adc3ae0f38b15e9a3e311b3f68945399",
+  "novidades": "• O IP da TV não aparece mais na tela Transmitir para TV, só o nome e a marca\n• A atualização automática do EPG continua ligada a cada 6 horas\n"
 }
